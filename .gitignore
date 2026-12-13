@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.user
+# קובץ הסביבה עם הטוקן – לא מעלים ל-Git
+CvSite.Api/appsettings.Development.json
